@@ -29,20 +29,33 @@ void digit_sum() {
     (void)total;
 }
 
+void count_spaces() {
+    std::string text = "a b  c   d";
+    int spaces = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == ' ') spaces += 1;
+    }
+    (void)spaces;
+}
+
+void power_of_two() {
+    unsigned int n = 64u;
+    bool is_power = (n != 0u) && ((n & (n - 1u)) == 0u);
+    (void)is_power;
+}
+
 extern "C" int hidden_bridge();
-extern "C" void noble_hollow();
-extern "C" void frost_crescent();
-extern "C" void amber_boulder();
-extern "C" void quiet_ember();
+extern "C" void prime_signal();
+extern "C" void hidden_kite();
 
 int main() {
     max_of_two();
     cube_value();
     square_value();
     digit_sum();
-    noble_hollow();
-    frost_crescent();
-    amber_boulder();
-    quiet_ember();
+    count_spaces();
+    power_of_two();
+    prime_signal();
+    hidden_kite();
     return hidden_bridge();
 }
