@@ -28,16 +28,34 @@ void square_value() {
     (void)square;
 }
 
+void digit_sum() {
+    int n = 9081;
+    int total = 0;
+    while (n > 0) {
+        total += n % 10;
+        n /= 10;
+    }
+    (void)total;
+}
+
+void power_of_two() {
+    unsigned int n = 64u;
+    bool is_power = (n != 0u) && ((n & (n - 1u)) == 0u);
+    (void)is_power;
+}
+
 extern "C" int hidden_bridge();
-extern "C" void subtle_hollow();
-extern "C" void verdant_thicket();
+extern "C" void brisk_canyon();
+extern "C" void gentle_hollow();
 
 int main() {
     count_spaces();
     max_of_two();
     cube_value();
     square_value();
-    subtle_hollow();
-    verdant_thicket();
+    digit_sum();
+    power_of_two();
+    brisk_canyon();
+    gentle_hollow();
     return hidden_bridge();
 }
